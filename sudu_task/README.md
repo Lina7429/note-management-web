@@ -15,3 +15,6 @@ My changes: Reviewed and edit the CSS to fit the application.
 
 ai prompt:suggest a clean and simple design for the note management web
 My changes: Made some changes to the design
+
+live demo
+https://6b141f3acb574b71b2537d62--note-management-web.netlify.app
