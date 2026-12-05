@@ -3,7 +3,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 
-const API_URL = 'http://localhost:3000/api/notes'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api/notes'
 
 const notes = ref([])
 const title = ref('')
