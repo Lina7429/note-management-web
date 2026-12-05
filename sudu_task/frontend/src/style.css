@@ -1,0 +1,131 @@
+
+* {
+  box-sizing: border-box;
+
+}
+
+body {
+  margin: 0;
+  font-family: arial, sans-serif;
+  background: #f5f6fa;
+  color: #1e293b;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 25px;
+}
+
+header {
+  margin-bottom: 35px;
+}
+
+header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #172554;
+}
+
+header p {
+  color: #9bb0cd;
+  font-size: 15px;
+}
+
+.editor,
+.note-card {
+  background: white;
+  padding: 26px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  border: 1px solid #e2e8f0;
+
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px 14px;
+  margin-bottom: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2563eb;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 17px;
+  border: 5px solid transparent;
+  border-radius: 7px;
+  background: #2b5ecd;
+  color: white;
+  font-weight: 600;
+
+
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.cancel {
+  background: #64748b;
+}
+
+.cancel:hover {
+  background: #475569;
+}
+
+.delete {
+  background: #dc2626;
+}
+
+.delete:hover {
+  background: #b91c1c;
+}
+
+.note-card h3 {
+  margin-top: 0;
+  color: #1e293b;
+  font-size: 17px;
+}
+
+.note-card p {
+  color: #475569;
+
+}
+
+.empty {
+  color: #94a3b8;
+  text-align: center;
+  padding: 30px 10px;
+  background: white;
+  border-radius: 10px;
+  border: 1px dashed #cbd5e1;
+}
+
